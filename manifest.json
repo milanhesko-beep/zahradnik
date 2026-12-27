@@ -1,0 +1,17 @@
+{
+  "name": "Záhradník – celoročný skleník",
+  "short_name": "Záhradník",
+  "description": "Záhradný denník, lunárny a fenologický kalendár, semená, zásoby a barter. Funguje offline.",
+  "lang": "sk",
+  "start_url": "./index.html#dnes",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2f4ee",
+  "theme_color": "#2f6b3a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
